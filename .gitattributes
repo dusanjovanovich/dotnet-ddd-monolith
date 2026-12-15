@@ -1,0 +1,22 @@
+* text=auto
+
+*.sln     text eol=crlf
+*.csproj  text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.pyproj  text eol=crlf
+*.sh      text eol=lf
+gradlew   text eol=lf
+
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.jar   binary
+*.onnx  binary
+*.zip   binary
+
+# GitHub language stats
+docs/** linguist-documentation
